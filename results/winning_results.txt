@@ -1,0 +1,8 @@
+WinningModel Evaluation Results
+========================================
+Checkpoint: checkpoints/best_clean.pt
+Best val minFDE: 0.3355
+
+minADE: 0.1549
+minFDE: 0.3355
+MR: 0.0032
